@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Mockups IA",
+  "description": "Faça upload de uma imagem, escolha um contexto e um estilo, e gere quatro mockups de alta qualidade instantaneamente usando IA. Perfeito para logotipos, ilustrações e layouts.",
+  "requestFramePermissions": []
+}
