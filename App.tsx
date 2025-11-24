@@ -1,4 +1,3 @@
-
 import React, { useState, useCallback } from 'react';
 import { generateMockup } from './services/geminiService';
 import { MOCKUP_CATEGORIES } from './constants';
@@ -91,7 +90,7 @@ const App: React.FC = () => {
       <main className="w-full max-w-6xl mx-auto">
         <header className="text-center mb-10">
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-800 tracking-tight">
-            Gerador de Mockups com IA
+            GARADOR MOCKUPS LINDEILSON FREIRE
           </h1>
           <p className="mt-3 text-lg text-gray-600 max-w-2xl mx-auto">
             Transforme suas imagens em mockups profissionais com um único clique.

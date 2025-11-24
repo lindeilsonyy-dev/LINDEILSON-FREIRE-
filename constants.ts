@@ -1,4 +1,3 @@
-
 import type { MockupCategory } from './types';
 
 export const MOCKUP_CATEGORIES: MockupCategory[] = [
@@ -11,4 +10,5 @@ export const MOCKUP_CATEGORIES: MockupCategory[] = [
   { id: 'tablet', name: 'Tablet' },
   { id: 'mug', name: 'Caneca' },
   { id: 'tote_bag', name: 'Sacola' },
+  { id: 'car', name: 'Carro' },
 ];
